@@ -9,7 +9,6 @@
   <b>B.Tech Computer Science Engineering Student & Full-Stack Developer</b><br>
   📍 Based in Pune, India
 </p>
-
 ---
 
 ### 💻 About Me
